@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Credit Card Fraud Detection | CC Guard</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/predict.css">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- Minimal Navigation -->
+        <nav class="flex justify-between items-center">
+            <a href="index.html" class="nav-brand" style="color: var(--text);">
+                <i class="ph ph-arrow-left"></i>
+                Back to Home
+            </a>
+            <div class="nav-brand">
+                CC<span>Guard</span>
+            </div>
+        </nav>
+
+        <section class="predict-section">
+            <div class="form-card">
+                <div class="form-header">
+                    <h2>Credit Card Fraud Detection</h2>
+                    <p>Enter the credit card transaction details below to verify authenticity</p>
+                </div>
+                
+                <form id="predictionForm" class="predict-form">
+                    <div class="form-grid">
+                        <div class="form-group full-width">
+                            <label for="algorithm">Detection Algorithm</label>
+                            <select id="algorithm" name="algorithm" required>
+                                <option value="knn">K-Nearest Neighbor (KNN)</option>
+                                <option value="lr">Logistic Regression</option>
+                                <option value="svm">Support Vector Machine (SVM)</option>
+                                <option value="dt">Decision Tree</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group full-width">
+                            <label for="amount">Transaction Amount (₹)</label>
+                            <input type="number" id="amount" name="amount" placeholder="e.g., 2500.00" step="0.01" min="0" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="merchant">Merchant Category</label>
+                            <select id="merchant" name="merchant" required>
+                                <option value="" disabled selected>Select Category</option>
+                                <option value="Restaurant">Restaurant</option>
+                                <option value="Fashion">Fashion</option>
+                                <option value="Grocery">Grocery</option>
+                                <option value="Medical">Medical</option>
+                                <option value="Travel">Travel</option>
+                                <option value="Fuel">Fuel</option>
+                                <option value="Electronics">Electronics</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="type">Transaction Type</label>
+                            <select id="type" name="type" required>
+                                <option value="" disabled selected>Select Type</option>
+                                <option value="Online">Online</option>
+                                <option value="POS">Point of Sale (POS)</option>
+                                <option value="ATM">ATM Withdrawal</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="location">Location</label>
+                            <select id="location" name="location" required>
+                                <option value="" disabled selected>Select Location</option>
+                                <option value="Noida">Noida</option>
+                                <option value="Lucknow">Lucknow</option>
+                                <option value="Kanpur">Kanpur</option>
+                                <option value="Mumbai">Mumbai</option>
+                                <option value="Delhi">Delhi</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="international">International Transaction</label>
+                            <select id="international" name="international" required>
+                                <option value="" disabled selected>Select Option</option>
+                                <option value="No">No</option>
+                                <option value="Yes">Yes</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="form-actions">
+                        <button type="button" class="btn btn-outline" id="fillDemoBtn" style="width: auto; padding: 1rem;">
+                            <i class="ph ph-magic-wand"></i> Demo Data
+                        </button>
+                        <button type="submit" class="btn btn-primary btn-submit">
+                            <i class="ph ph-scan"></i> Analyze Transaction
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </div>
+
+    <!-- Loading Overlay -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="spinner"></div>
+        <div class="loading-text">Analyzing transaction securely...</div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <i class="ph ph-warning-circle" style="font-size: 1.5rem;"></i>
+        <span id="toastMsg">Error connecting to server.</span>
+    </div>
+
+    <script src="js/predict.js"></script>
+</body>
+</html>

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Credit Card Fraud Detection | Modern AI Intelligence</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Using Phosphor Icons for a clean, minimal look -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- Navigation -->
+        <nav class="flex justify-between items-center">
+            <div class="nav-brand">
+                <i class="ph ph-shield-check"></i>
+                CC<span>Guard</span>
+            </div>
+            <ul class="nav-links items-center">
+                <li><a href="#about">About</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="predict.html" class="btn btn-primary">Analyze Now</a></li>
+            </ul>
+        </nav>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <h1>Credit Card <span>Fraud Detection.</span></h1>
+                    <p>Leverage the power of Machine Learning to analyze transactions in real-time. Protect your financial assets with cutting-edge prediction models.</p>
+                    <div class="flex gap-1" style="gap: 1rem;">
+                        <a href="predict.html" class="btn btn-primary">
+                            Analyze Transaction
+                            <i class="ph ph-arrow-right"></i>
+                        </a>
+                        <a href="#features" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+                
+                <div class="hero-image" style="height: 500px; background: linear-gradient(45deg, var(--primary), var(--secondary)); display: flex; align-items: center; justify-content: center; position: relative;">
+                    <!-- Elegant Abstract Representation instead of a generic image -->
+                    <i class="ph ph-fingerprint" style="font-size: 15rem; color: rgba(255,255,255,0.1);"></i>
+                    <i class="ph ph-scan" style="font-size: 8rem; color: var(--accent); position: absolute;"></i>
+                    
+                    <div class="hero-glass-card">
+                        <div class="icon-box">
+                            <i class="ph ph-shield-check"></i>
+                        </div>
+                        <div>
+                            <p style="margin: 0; font-size: 0.85rem; color: var(--text);">System Status</p>
+                            <h4 style="margin: 0; font-size: 1.1rem;">Active & Secure</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" style="padding: 5rem 0; background-color: var(--surface);">
+        <div class="container">
+            <div class="section-header">
+                <h2>About the Project</h2>
+                <p>An educational machine learning initiative designed for academic excellence.</p>
+            </div>
+            
+            <div class="hero-grid" style="align-items: center; gap: 4rem;">
+                <div style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.05); padding: 2rem; border-radius: var(--radius); height: 100%;">
+                    <h3 style="margin-bottom: 1rem; color: var(--accent); display: flex; align-items: center; gap: 0.5rem;">
+                        <i class="ph ph-student"></i> Academic Purpose
+                    </h3>
+                    <p style="color: var(--text); line-height: 1.6; margin-bottom: 1.5rem;">
+                        This Credit Card Fraud Detection System was developed as a BCA Data Analytics Mini Project. It serves as a practical demonstration of integrating a Python Flask backend with a modern web frontend.
+                    </p>
+                    <p style="color: var(--text); line-height: 1.6;">
+                        Rather than relying on simple rule-based logic, this system implements a strict Scikit-Learn pipeline to evaluate transactions against mathematical models like K-Nearest Neighbors and Logistic Regression.
+                    </p>
+                </div>
+                
+                <div style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.05); padding: 2rem; border-radius: var(--radius); height: 100%;">
+                    <h3 style="margin-bottom: 1rem; color: var(--accent); display: flex; align-items: center; gap: 0.5rem;">
+                        <i class="ph ph-database"></i> How It Works
+                    </h3>
+                    <ul style="list-style-type: none; padding: 0; display: flex; flex-direction: column; gap: 1rem; color: var(--text);">
+                        <li style="display: flex; gap: 1rem;">
+                            <i class="ph ph-check-circle" style="color: var(--primary); font-size: 1.25rem;"></i>
+                            <div><strong>Preprocessing:</strong> Raw categorical data (like Location) is transformed using One-Hot Encoding.</div>
+                        </li>
+                        <li style="display: flex; gap: 1rem;">
+                            <i class="ph ph-check-circle" style="color: var(--primary); font-size: 1.25rem;"></i>
+                            <div><strong>Evaluation:</strong> Models are strictly evaluated on unseen Test data using F1 and ROC-AUC metrics.</div>
+                        </li>
+                        <li style="display: flex; gap: 1rem;">
+                            <i class="ph ph-check-circle" style="color: var(--primary); font-size: 1.25rem;"></i>
+                            <div><strong>Prediction:</strong> The system returns a calculated Probability and a transparent Risk Level.</div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Choose CC Guard?</h2>
+                <p>Advanced analytics combined with a premium user experience.</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="ph ph-lightning feature-icon"></i>
+                    <h3>Real-time Analysis</h3>
+                    <p>Get instant predictions on transaction authenticity using our highly optimized Random Forest model.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <i class="ph ph-chart-line-up feature-icon"></i>
+                    <h3>High Accuracy</h3>
+                    <p>Trained on thousands of data points to minimize false positives and maximize threat detection.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <i class="ph ph-lock-key feature-icon"></i>
+                    <h3>Privacy First</h3>
+                    <p>Your transaction data is processed securely and is never stored permanently on our servers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="nav-brand" style="justify-content: center; margin-bottom: 1rem; color: #FFF;">
+                <i class="ph ph-shield-check"></i>
+                CC<span style="color: var(--accent);">Guard</span>
+            </div>
+            <p>BCA Data Analytics Mini Project.</p>
+            <p style="margin-top: 1rem; font-size: 0.85rem;">Designed with minimalism and modern aesthetics.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

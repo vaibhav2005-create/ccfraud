@@ -1,0 +1,168 @@
+/* result.css - styles for the prediction result visualization */
+
+.result-section {
+    min-height: calc(100vh - 160px);
+    padding: 4rem 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.result-card {
+    background-color: var(--cards);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+    width: 100%;
+    max-width: 700px;
+    padding: 3rem;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    animation: slideUp 0.5s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+@keyframes slideUp {
+    from { transform: translateY(30px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+.result-header {
+    margin-bottom: 2.5rem;
+    padding-bottom: 2.5rem;
+    border-bottom: 1px solid rgba(111, 78, 55, 0.1);
+}
+
+.icon-wrapper {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.5rem auto;
+    font-size: 2.5rem;
+}
+
+.status-genuine .icon-wrapper {
+    background-color: var(--success-light);
+    color: var(--success);
+}
+
+.status-fraud .icon-wrapper {
+    background-color: var(--fraud-light);
+    color: var(--fraud);
+}
+
+.result-title {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.status-genuine .result-title {
+    color: var(--success);
+}
+
+.status-fraud .result-title {
+    color: var(--fraud);
+}
+
+.result-subtitle {
+    font-size: 1.1rem;
+}
+
+.metrics-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.metric-box {
+    background-color: var(--background);
+    padding: 1.5rem;
+    border-radius: var(--radius-md);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.metric-label {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--text-light);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.5rem;
+}
+
+.metric-value {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.status-genuine .metric-value {
+    color: var(--success);
+}
+
+.status-fraud .metric-value {
+    color: var(--fraud);
+}
+
+.summary-box {
+    text-align: left;
+    background-color: var(--background);
+    padding: 2rem;
+    border-radius: var(--radius-md);
+    margin-bottom: 3rem;
+    border-left: 4px solid var(--accent);
+}
+
+.status-genuine .summary-box { border-left-color: var(--success); }
+.status-fraud .summary-box { border-left-color: var(--fraud); }
+
+.summary-box h3 {
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+}
+
+.summary-box p {
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+}
+.summary-box p:last-child {
+    margin-bottom: 0;
+}
+
+.actions {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.top-decorator {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 8px;
+}
+
+.status-genuine .top-decorator { background-color: var(--success); }
+.status-fraud .top-decorator { background-color: var(--fraud); }
+
+@media (max-width: 600px) {
+    .metrics-container {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    .actions {
+        flex-direction: column;
+    }
+    
+    .result-card {
+        padding: 2rem 1.5rem;
+    }
+}

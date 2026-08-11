@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analysis Result | CC Guard</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/result.css">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- Minimal Navigation -->
+        <nav class="flex justify-between items-center">
+            <div class="nav-brand">
+                CC<span>Guard</span>
+            </div>
+        </nav>
+
+        <section class="result-section">
+            <div class="result-card" id="resultCard">
+                <div class="top-decorator"></div>
+                
+                <div class="result-header">
+                    <div class="icon-wrapper" id="resultIcon">
+                        <!-- Icon injected by JS -->
+                    </div>
+                    <h2 class="result-title" id="resultTitle">Analyzing...</h2>
+                    <p class="result-subtitle" id="resultSubtitle">Please wait</p>
+                </div>
+                
+                <div class="metrics-container">
+                    <div class="metric-box">
+                        <span class="metric-label">Fraud Probability</span>
+                        <span class="metric-value" id="probabilityValue">--%</span>
+                    </div>
+                    <div class="metric-box">
+                        <span class="metric-label">Risk Level</span>
+                        <span class="metric-value" id="riskValue">--</span>
+                    </div>
+                </div>
+                
+                <div class="summary-box">
+                    <h3>CREDIT CARD TRANSACTION SUMMARY</h3>
+                    <p><strong>Amount:</strong> <span id="summaryAmount">--</span></p>
+                    <p><strong>Merchant Category:</strong> <span id="summaryMerchant">--</span></p>
+                    <p><strong>Transaction Type:</strong> <span id="summaryType">--</span></p>
+                    <p><strong>Location:</strong> <span id="summaryLocation">--</span></p>
+                    <p><strong>International:</strong> <span id="summaryInternational">--</span></p>
+                    <p><strong>Algorithm:</strong> <span id="summaryAlgorithm">--</span></p>
+                </div>
+                
+                <div class="summary-box" id="flagReasonsContainer" style="display: none; border-left: 4px solid var(--fraud);">
+                    <h3 style="color: var(--fraud);">WHY WAS THIS TRANSACTION FLAGGED?</h3>
+                    <ul id="flagReasonsList" style="margin-top: 0.5rem; padding-left: 1.5rem; color: var(--text-light);">
+                    </ul>
+                </div>
+                
+                <div class="summary-box" id="recommendedActionContainer">
+                    <h3>RECOMMENDED ACTION</h3>
+                    <p id="recommendedActionText">--</p>
+                </div>
+                
+                <div class="actions">
+                    <a href="predict.html" class="btn btn-primary">
+                        <i class="ph ph-arrow-counter-clockwise"></i>
+                        Analyze Another
+                    </a>
+                    <a href="index.html" class="btn btn-outline">
+                        <i class="ph ph-house"></i>
+                        Home
+                    </a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="js/result.js"></script>
+</body>
+</html>
