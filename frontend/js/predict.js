@@ -9,8 +9,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // API Endpoint: Use relative for Render, but fallback to localhost if testing via file://
     const API_URL = window.location.protocol === 'file:' || (window.location.hostname === '127.0.0.1' && window.location.port !== '5000')
-        ? 'http://127.0.0.1:5000/predict' 
-        : '/predict';
+        ? 'http://127.0.0.1:5000/api/predict' 
+        : '/api/predict';
 
     // Show Toast Notification
     const showToast = (message, type = 'error') => {
@@ -105,7 +105,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 
                 // Add a small artificial delay to show the nice loading animation
                 setTimeout(() => {
-                    window.location.href = 'result.html';
+                    window.location.href = '/result';
                 }, 800);
 
             } catch (error) {

@@ -288,6 +288,7 @@ footer p {
     .hero-grid {
         grid-template-columns: 1fr;
         text-align: center;
+        gap: 2rem;
     }
     
     .hero-content p {
@@ -301,11 +302,33 @@ footer p {
 }
 
 @media (max-width: 768px) {
+    .hero {
+        padding: 2rem 0;
+    }
+
     .hero-content h1 {
-        font-size: 2.5rem;
+        font-size: 2.2rem;
     }
     
     .nav-links {
         display: none; /* simple mobile behavior */
+    }
+
+    .features {
+        padding: 3rem 0;
+    }
+
+    .hero-image {
+        height: 350px !important;
+    }
+
+    .btn {
+        width: 100%;
+        margin-bottom: 0.5rem;
+    }
+    
+    .hero-content .flex {
+        flex-direction: column;
+        gap: 0.5rem !important;
     }
 }
